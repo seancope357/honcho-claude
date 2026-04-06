@@ -1,0 +1,15 @@
+[project]
+name = "honcho-claude"
+version = "0.1.0"
+description = "Claude agent with Honcho persistent memory"
+requires-python = ">=3.11"
+dependencies = [
+    "honcho-ai>=2.1.1",
+    "anthropic>=0.50.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
